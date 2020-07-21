@@ -1,5 +1,3 @@
-# Send SMS
-
 :exclamation: Requires `SEND_SMS` permission.
 Add the following permission in your `AndroidManifest.xml`
 ```xml
