@@ -22,7 +22,7 @@ This plugin tries to replicate some of the functionality provided by Android's [
  - [x] [Listen to incoming SMS](https://github.com/shounakmulay/Telephony/wiki/Listening-for-incoming-SMS)
 	 - [x] When app is in foreground
 	 - [x] When app is in background
- - [x] [Network data and metrics](#network-data-and-metrics)
+ - [x] [Network data and metrics](https://github.com/shounakmulay/Telephony/wiki/Network-data-and-metrics)
 	 - [x] Cellular data state
 	 - [x] Call state
 	 - [x] Data activity
