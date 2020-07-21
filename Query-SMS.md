@@ -10,14 +10,11 @@ Add the following permission in your `AndroidManifest.xml`
 
 ### getInboxSms()
 
-|Parameters|Type|Description| Optional |
-| :---: | --- | --- | --- |
-|  
-
-
-Use one of `getInboxSms()`, `getSentSms()` or `getDraftSms()` functions to query the messages on device.
-
-You can provide the list of `SmsColumns` that need to be returned by the query.
+|Parameters|Type|Description| Optional | Default Value |
+| :---: | --- | --- | :---: | --- |
+|  Columns | List of [`SmsColumn`](#smscolumn) | Columns to be returned by the query | ✔️ | [ `SmsColumn.ID`, `SmsColumn.ADDRESS`, `SmsColumn.BODY`, `SmsColumn.DATE` ] |
+| Filter | [`SmsFilter`](#smsfilter) | Filters the result by given constraints. Works like `SQL WHERE` clause. | ✔️ | `null` |
+| sortOrder | List of [`OrderBy`](#orderby) | Sorts the result prioritized by order of declaration. | ✔️ | `null` |
 
 If not explicitly specified, defaults to `[
   SmsColumn.ID,
