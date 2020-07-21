@@ -18,7 +18,7 @@ This plugin tries to replicate some of the functionality provided by Android's [
 	 - [x] Inbox
 	 - [x] Sent
 	 - [x] Draft
- - [x] [Query Conversations](#query-conversations)
+ - [x] [Query Conversations](https://github.com/shounakmulay/Telephony/wiki/Query-Conversations)
  - [x] [Listen to incoming SMS](#listen-to-incoming-sms)
 	 - [x] When app is in foreground
 	 - [x] When app is in background
