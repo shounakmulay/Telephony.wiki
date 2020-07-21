@@ -10,12 +10,12 @@ Add the following permission in your `AndroidManifest.xml`
 
 ### sendSms()
 
-| Parameters | Type | Description |
-| :---: | --- | --- |
-| to | `String` | Number to send SMS to |
-| message | `String` | Message to send |
-| isMultipart | `bool` | If the body of the message is longer than the standard SMS length limit of `160 characters`, you can send a multipart SMS by setting the `isMultipart` flag. |
-| statusListener | [`SmsSendStatusListener`](#smssendstatuslistener) | Receives SMS sent and delivered events |
+| Parameters | Type | Description | Optional |
+| :---: | --- | --- | :---: |
+| to | `String` | Number to send SMS to | ❌ |
+| message | `String` | Message to send | ❌ |
+| isMultipart | `bool` | If the body of the message is longer than the standard SMS length limit of `160 characters`, you can send a multipart SMS by setting the `isMultipart` flag. | ✔️ |
+| statusListener | [`SmsSendStatusListener`](#smssendstatuslistener) | Receives SMS sent and delivered events | ✔️ |
 
 
 ```dart
@@ -43,10 +43,10 @@ telephony.sendSms(
 ***
 
 ### sendSmsByDefaultApp()
-| Parameters | Type | Description |
-| :---: | --- | --- |
-| to | `String` | Number to send SMS to |
-| message | `String` | Message to send |
+| Parameters | Type | Description | Optional |
+| :---: | --- | --- | :---: |
+| to | `String` | Number to send SMS to | ❌ |
+| message | `String` | Message to send | ❌ |
 
 Opens the default SMS app with the number and the message passed to the function.
 
