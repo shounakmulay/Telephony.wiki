@@ -1,1 +1,41 @@
-Welcome to the Telephony wiki!
+# Telephony
+|:exclamation: This plugin currently only works on Android Platform|
+|------------------------------------------------------------------|
+
+
+A Flutter plugin to use telephony features such as
+- Send SMS Messages
+- Query SMS Messages
+- Listen for incoming SMS
+- Retrieve various network parameters
+
+This plugin tries to replicate some of the functionality provided by Android's [Telephony](https://developer.android.com/reference/android/provider/Telephony) class.
+
+## Features
+
+ - [x] [Send SMS](#send-sms)
+ - [x] [Query SMS](#query-sms)
+	 - [x] Inbox
+	 - [x] Sent
+	 - [x] Draft
+ - [x] [Query Conversations](#query-conversations)
+ - [x] [Listen to incoming SMS](#listen-to-incoming-sms)
+	 - [x] When app is in foreground
+	 - [x] When app is in background
+ - [x] [Network data and metrics](#network-data-and-metrics)
+	 - [x] Cellular data state
+	 - [x] Call state
+	 - [x] Data activity
+	 - [x] Network operator
+	 - [x] Network operator name
+	 - [x] Data network type
+	 - [x] Phone type
+	 - [x] Sim operator
+	 - [x] Sim operator name
+	 - [x] Sim state
+	 - [x] Network roaming
+	 - [x] Signal strength
+	 - [x] Service state
+ - [ ] SMS Retriever API
+ - [ ] Start Phone Call
+ - [ ] iOS support
