@@ -1,19 +1,32 @@
-:exclamation: Requires `SEND_SMS` permission.
+|:exclamation: Requires `SEND_SMS` permission.|
+|------|
+
 Add the following permission in your `AndroidManifest.xml`
 ```xml
 <uses-permission android:name="android.permission.SEND_SMS"/>
 ```
 
-SMS can either be sent directly or via the default SMS app.
-### Send SMS directly from your app: </summary>
+***
+
+### sendSms()
+
+| Parameters | Type | Description |
+| :---: | --- | --- |
+| to | `String` | Number to send SMS to |
+| message | `String` | Message to send |
+| isMultipart | `bool` | If the body of the message is longer than the standard SMS length limit of `160 characters`, you can send a multipart SMS by setting the `isMultipart` flag. |
+| statusListener | [`SmsSendStatusListener`](#smssendstatuslistener) | Receives SMS sent and delivered events |
+
 
 ```dart
+Telephony telephony = Telephony.instance;
+
 telephony.sendSms(
 	to: "1234567890",
 	message: "May the force be with you!"
 	);
 ```
-If you want to listen to the status of the message being sent, provide `SmsSendStatusListener` to the `sendSms` function.
+If you want to listen to the status of the message being sent, provide[`SmsSendStatusListener`](#smssendstatuslistener) to the `sendSms` function.
 ```dart
 final SmsSendStatusListener listener = (SendStatus status) {
 	// Handle the status
@@ -25,9 +38,40 @@ telephony.sendSms(
 	statusListener: listener
 	);
 ```
-If the body of the message is longer than the standard SMS length limit of `160 characters`, you can send a multipart SMS by setting the `isMultipart` flag.
 
-### Send SMS via the default SMS app:
+
+***
+
+### sendSmsByDefaultApp()
+| Parameters | Type | Description |
+| :---: | --- | --- |
+| to | `String` | Number to send SMS to |
+| message | `String` | Message to send |
+
+Opens the default SMS app with the number and the message passed to the function.
+
 ```dart
 telephony.sendSmsByDefaultApp(to: "1234567890", message: "May the force be with you!");
 ```
+
+***
+
+### SmsSendStatusListener
+
+Receives [`SendStatus`](#sendstatus) when SMS is `sent` and `delivered`.
+
+```dart
+SmsSendStatusListener listener = (SendStatus status) {
+	// Handle the status
+	};
+```
+
+***
+
+### SendStatus
+
+| Type | Values |
+| ---  | ---  |
+| Enum | `SENT`, `DELIVERED` |
+
+***
