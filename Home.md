@@ -14,7 +14,7 @@ This plugin tries to replicate some of the functionality provided by Android's [
 ## Features
 
  - [x] [Send SMS](https://github.com/shounakmulay/Telephony/wiki/Send-SMS)
- - [x] [Query SMS](#query-sms)
+ - [x] [Query SMS](https://github.com/shounakmulay/Telephony/wiki/Query-SMS)
 	 - [x] Inbox
 	 - [x] Sent
 	 - [x] Draft
