@@ -1,4 +1,4 @@
-# Telephony
+
 |:exclamation: This plugin currently only works on Android Platform|
 |------------------------------------------------------------------|
 
