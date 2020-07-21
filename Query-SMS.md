@@ -1,8 +1,19 @@
-:exclamation: Requires `READ_SMS` permission.
+|:exclamation: Requires `READ_SMS` permission.|
+|----|
+
 Add the following permission in your `AndroidManifest.xml`
 ```xml
 <uses-permission android:name="android.permission.READ_SMS"/>
 ```
+
+***
+
+### getInboxSms()
+
+|Parameters|Type|Description| Optional |
+| :---: | --- | --- | --- |
+|  
+
 
 Use one of `getInboxSms()`, `getSentSms()` or `getDraftSms()` functions to query the messages on device.
 
